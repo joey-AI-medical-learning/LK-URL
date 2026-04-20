@@ -14,9 +14,9 @@ CUDA = 11.1
 #### 2. Clone the repo.;
 
 ```
-https://github.com/joey-AI-medical-learning/UniMoCo.git
+https://github.com/joey-AI-medical-learning/LK-URL.git
 ```
-#### 3. Put the data in './UniMoCo/data/';
+#### 3. Put the data in './LK-URL/data/';
 #### 4. Training;
 ```
 python train_segmentation.py    #for Brain segmentation training
